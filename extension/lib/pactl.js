@@ -22,7 +22,7 @@ export function isAvailable() {
  * @param {Gio.Cancellable|null} cancellable
  * @returns {Promise<string>}
  */
-export function run(args, cancellable = null) {
+function run(args, cancellable = null) {
     return new Promise((resolve, reject) => {
         let proc;
         try {

@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the
 project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] - 2026-12-15
+
+### Changed
+- `run()` in `lib/pactl.js` is no longer exported; it is only used inside the module
+  (extensions.gnome.org review).
+
 ## [1.0.2] - 2026-12-15
 
 ### Changed
@@ -29,6 +35,7 @@ project uses [Semantic Versioning](https://semver.org/).
 - Tile subtitle with the number of apps playing / rerouted.
 - Brazilian Portuguese translation.
 
+[1.0.3]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.3
 [1.0.2]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.2
 [1.0.1]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.1
 [1.0.0]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.0
