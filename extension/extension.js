@@ -69,6 +69,7 @@ class RouterToggle extends QuickMenuToggle {
             gicon: extension.icon,
             toggleMode: false,
         });
+        this.add_style_class_name('audio-router-toggle');
 
         this._cancellable = new Gio.Cancellable();
         this._refreshId = 0;

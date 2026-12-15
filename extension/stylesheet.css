@@ -8,3 +8,11 @@
 .audio-router-empty {
   font-style: italic;
 }
+
+/* Some shell themes (e.g. WhiteSur) give every .quick-toggle a fixed width,
+   which also hits the inner toggle of a menu toggle and pushes the arrow
+   out of the grid cell. Let our inner toggle shrink to make room for it. */
+.audio-router-toggle .quick-toggle {
+  min-width: 0;
+  max-width: 1000px;
+}

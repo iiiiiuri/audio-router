@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Audio Router logo" width="128" height="128">
-
-# Audio Router
-
-**Choose the output device of each app, right from GNOME Quick Settings.**
+<img src="assets/social-preview.png" alt="Audio Router: pick the output device of each app, right from GNOME Quick Settings" width="100%">
 
 [![CI](https://github.com/iiiiiuri/audio-router/actions/workflows/ci.yml/badge.svg)](https://github.com/iiiiiuri/audio-router/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/iiiiiuri/audio-router?sort=semver)](https://github.com/iiiiiuri/audio-router/releases)
@@ -12,8 +8,6 @@
 [![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-46_|_47_|_48_|_49-4A86CF?logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/12364/audio-router/)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL_v2+-blue.svg)](LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-iiiiiuri-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iiiiiuri)
-
-<img src="assets/screenshot.png" alt="The App Audio menu in Quick Settings, listing apps with the device each one plays on" width="392">
 
 </div>
 
@@ -88,6 +82,8 @@ Then log out and back in and run `gnome-extensions enable audio-router@iiiiiuri.
 
 ## Usage
 
+<img src="assets/screenshot.png" alt="The App Audio menu in Quick Settings, listing apps with the device each one plays on" width="386" align="right">
+
 1. Open **Quick Settings** (top-right corner of the screen).
 2. Click the arrow next to **App Audio**.
 3. Open an app's submenu and choose a device.
@@ -116,6 +112,19 @@ reports that a stream was added or removed.
 Easy Effects grabs every app by default. Turn off **Process all output streams** in
 Easy Effects' preferences, or exclude the app in its **Players** tab. Then pick
 *Easy Effects Sink* in Audio Router only for the apps that should get effects.
+</details>
+
+<details>
+<summary><b>Menu arrows overflow or look like an empty bar (WhiteSur and similar themes)</b></summary>
+
+Some shell themes give every `.quick-toggle` a fixed width, which on GNOME 46+ pushes the
+arrow of *every* menu toggle (Wired, VPN, Bluetooth...) out of its cell. Audio Router
+protects its own tile; to fix the others, add this to the end of the theme's
+`gnome-shell.css` and reload the theme (or log out and back in):
+
+```css
+.quick-menu-toggle .quick-toggle { min-width: 0; max-width: 1000px; }
+```
 </details>
 
 <details>

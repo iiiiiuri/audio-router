@@ -4,6 +4,16 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the
 project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-15
+
+### Changed
+- New icon and logo: a speaker splitting into two outputs, crisp at 16 px.
+- New screenshot and social preview.
+
+### Fixed
+- The tile's menu arrow no longer overflows its grid cell with shell themes that
+  force a fixed width on quick toggles (e.g. WhiteSur).
+
 ## [1.0.1] - 2026-12-15
 
 ### Fixed
@@ -19,5 +29,6 @@ project uses [Semantic Versioning](https://semver.org/).
 - Tile subtitle with the number of apps playing / rerouted.
 - Brazilian Portuguese translation.
 
+[1.0.2]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.2
 [1.0.1]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.1
 [1.0.0]: https://github.com/iiiiiuri/audio-router/releases/tag/v1.0.0

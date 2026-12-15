@@ -1,6 +1,6 @@
 {
   "name": "audio-router",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "GNOME Shell extension: choose the output device of each app from Quick Settings",
   "license": "GPL-2.0-or-later",
