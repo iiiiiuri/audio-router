@@ -81,7 +81,7 @@ class RouterToggle extends QuickMenuToggle {
         this.menu.addSettingsAction(_('Sound Settings'), 'gnome-sound-panel.desktop');
 
         this.connect('clicked', () => this.menu.open());
-        this.menu.connect('open-state-changed', (_m, open) => {
+        this._menuOpenId = this.menu.connect('open-state-changed', (_m, open) => {
             if (open)
                 this._refresh();
         });
@@ -173,6 +173,13 @@ class RouterToggle extends QuickMenuToggle {
         }
         this._mixerIds.forEach(id => this._mixer.disconnect(id));
         this._mixerIds = [];
+        this._mixer = null;
+        if (this._menuOpenId) {
+            this.menu.disconnect(this._menuOpenId);
+            this._menuOpenId = 0;
+        }
+        this._section.destroy();
+        this._section = null;
         super.destroy();
     }
 });
