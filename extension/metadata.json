@@ -1,0 +1,17 @@
+{
+  "uuid": "audio-router@iiiiiuri.github.io",
+  "name": "Audio Router",
+  "description": "Choose the output device of each app right from Quick Settings.\n\nOpen the \"App Audio\" tile to see every app that is playing sound and send it to any speaker, headset or virtual sink (e.g. Easy Effects). The choice is remembered by the sound server, so the app keeps using that device next time.\n\nRequires pactl (pulseaudio-utils), which works with both PipeWire and PulseAudio.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://github.com/iiiiiuri/audio-router",
+  "gettext-domain": "audio-router",
+  "version-name": "1.0.0",
+  "donations": {
+    "buymeacoffee": "iiiiiuri"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "audio-router",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GNOME Shell extension: choose the output device of each app from Quick Settings",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "gjs -m tests/model.test.js",
+    "build": "./scripts/build.sh",
+    "install-ext": "./scripts/build.sh --install",
+    "check": "python3 scripts/check-metadata.py",
+    "pot": "xgettext --from-code=UTF-8 --language=JavaScript --keyword=_ --keyword=ngettext:1,2 --package-name=audio-router -o po/audio-router.pot extension/extension.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  }
+}

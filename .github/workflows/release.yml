@@ -1,0 +1,31 @@
+name: Release
+
+# Push a tag like v1.0.1 (matching "version-name" in extension/metadata.json)
+# to build the package and publish a GitHub release with the zip attached.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install tools
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends gjs gettext zip
+      - name: Check version matches tag
+        run: python3 scripts/check-metadata.py "$GITHUB_REF_NAME"
+      - name: Unit tests
+        run: gjs -m tests/model.test.js
+      - name: Build
+        run: ./scripts/build.sh
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/*.shell-extension.zip \
+            --title "Audio Router $GITHUB_REF_NAME" \
+            --generate-notes

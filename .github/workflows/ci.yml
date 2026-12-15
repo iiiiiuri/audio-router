@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+
+  test:
+    name: Unit tests (gjs)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install gjs
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends gjs
+      - run: gjs -m tests/model.test.js
+
+  build:
+    name: Build package
+    runs-on: ubuntu-24.04
+    needs: [lint, test]
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install build tools
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends gettext zip
+      - run: python3 scripts/check-metadata.py
+      - name: Check translations template is up to date
+        run: |
+          xgettext --from-code=UTF-8 --language=JavaScript --keyword=_ --keyword=ngettext:1,2 \
+            --package-name=audio-router -o /tmp/new.pot extension/extension.js
+          diff <(grep -E '^msgid' po/audio-router.pot) <(grep -E '^msgid' /tmp/new.pot) \
+            || { echo "::error::po/audio-router.pot is outdated, run: npm run pot"; exit 1; }
+      - run: ./scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-router-extension
+          path: dist/*.zip
+          if-no-files-found: error

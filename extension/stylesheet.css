@@ -1,0 +1,10 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+
+.audio-router-status {
+  font-size: 0.9em;
+  padding: 0 6px;
+}
+
+.audio-router-empty {
+  font-style: italic;
+}
