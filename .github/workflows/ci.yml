@@ -47,7 +47,7 @@ jobs:
           diff <(grep -E '^msgid' po/audio-router.pot) <(grep -E '^msgid' /tmp/new.pot) \
             || { echo "::error::po/audio-router.pot is outdated, run: npm run pot"; exit 1; }
       - run: ./scripts/build.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: audio-router-extension
           path: dist/*.zip
