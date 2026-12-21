@@ -6,11 +6,13 @@
     "46",
     "47",
     "48",
-    "49"
+    "49",
+    "50",
+    "51"
   ],
   "url": "https://github.com/iiiiiuri/audio-router",
   "gettext-domain": "audio-router",
-  "version-name": "1.0.3",
+  "version-name": "1.0.4",
   "donations": {
     "buymeacoffee": "iiiiiuri"
   }

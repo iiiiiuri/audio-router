@@ -5,7 +5,7 @@
 [![CI](https://github.com/iiiiiuri/audio-router/actions/workflows/ci.yml/badge.svg)](https://github.com/iiiiiuri/audio-router/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/iiiiiuri/audio-router?sort=semver)](https://github.com/iiiiiuri/audio-router/releases)
 [![GNOME Extensions](https://img.shields.io/badge/extensions.gnome.org-Audio_Router-4A86CF?logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/12364/audio-router/)
-[![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-46_|_47_|_48_|_49-4A86CF?logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/12364/audio-router/)
+[![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-46_|_47_|_48_|_49_|_50_|_51-4A86CF?logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/12364/audio-router/)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL_v2+-blue.svg)](LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-iiiiiuri-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iiiiiuri)
 
@@ -33,7 +33,7 @@ at the same time and without opening a separate mixer.
 
 ## Requirements
 
-- GNOME Shell **46, 47, 48 or 49**
+- GNOME Shell **46 to 51**
 - **PipeWire** (with `pipewire-pulse`) or **PulseAudio**
 - The `pactl` command:
 

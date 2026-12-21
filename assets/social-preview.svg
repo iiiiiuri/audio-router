@@ -25,7 +25,7 @@
   <text x="98" y="456" font-family="Inter" font-weight="500" font-size="32" fill="#cbd5e1">right from GNOME Quick Settings.</text>
   <g font-family="Inter" font-weight="600" font-size="20">
     <rect x="98" y="500" width="168" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".15"/>
-    <text x="182" y="527" text-anchor="middle" fill="#e2e8f0">GNOME 46–49</text>
+    <text x="182" y="527" text-anchor="middle" fill="#e2e8f0">GNOME 46–51</text>
     <rect x="278" y="500" width="250" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".15"/>
     <text x="403" y="527" text-anchor="middle" fill="#e2e8f0">PipeWire · PulseAudio</text>
   </g>
