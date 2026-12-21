@@ -82,7 +82,7 @@ Then log out and back in and run `gnome-extensions enable audio-router@iiiiiuri.
 
 ## Usage
 
-<img src="assets/screenshot.png" alt="The App Audio menu in Quick Settings, listing apps with the device each one plays on" width="386" align="right">
+<img src="assets/screenshot.png" alt="The App Audio menu in Quick Settings, listing apps with the device each one plays on" width="394" align="right">
 
 1. Open **Quick Settings** (top-right corner of the screen).
 2. Click the arrow next to **App Audio**.
